@@ -1,1 +1,5 @@
-Welcome to the final_project_android wiki!
+loginผ่านfacobookได้
+
+uploadรูปได้
+
+กดเพิ่มเงินแล้วราคาเปลี่ยนทันที
